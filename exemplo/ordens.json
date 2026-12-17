@@ -1,0 +1,64 @@
+{
+  "orders": [
+    {
+      "id": "WO-101",
+      "asset": "Press P2",
+      "kind": "corrective",
+      "dueInDays": -2,
+      "downtimeHours": 6,
+      "cost": 4200,
+      "criticality": 5,
+      "status": "open"
+    },
+    {
+      "id": "WO-102",
+      "asset": "Conveyor C1",
+      "kind": "preventive",
+      "dueInDays": 3,
+      "downtimeHours": 1,
+      "cost": 600,
+      "criticality": 3,
+      "status": "open"
+    },
+    {
+      "id": "WO-103",
+      "asset": "Compressor A1",
+      "kind": "preventive",
+      "dueInDays": 12,
+      "downtimeHours": 2,
+      "cost": 900,
+      "criticality": 4,
+      "status": "open"
+    },
+    {
+      "id": "WO-104",
+      "asset": "Oven F3",
+      "kind": "corrective",
+      "dueInDays": 1,
+      "downtimeHours": 4,
+      "cost": 2600,
+      "criticality": 4,
+      "status": "open"
+    },
+    {
+      "id": "WO-105",
+      "asset": "Packer K7",
+      "kind": "preventive",
+      "dueInDays": 20,
+      "downtimeHours": 0.5,
+      "cost": 350,
+      "criticality": 2,
+      "status": "open"
+    },
+    {
+      "id": "WO-106",
+      "asset": "Pump B4",
+      "kind": "corrective",
+      "dueInDays": 6,
+      "downtimeHours": 3,
+      "cost": 1500,
+      "criticality": 3,
+      "status": "done"
+    }
+  ]
+}
