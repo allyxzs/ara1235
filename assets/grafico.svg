@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="350" viewBox="0 0 640 350">
+<rect width="640" height="350" fill="#200a10"/>
+<text x="24" y="40" fill="#ffffff" font-size="20" font-weight="bold">ARA 1235 · urgency score per work order</text>
+<text x="24" y="86" fill="#f4f1f8" font-size="14">WO-101 Press P2</text><rect x="24" y="94" width="520" height="14" rx="7" fill="#ffffff22"/><rect x="24" y="94" width="499.2" height="14" rx="7" fill="#c2334e"/><text x="556" y="106" fill="#e8a13a" font-size="14" font-weight="bold">96</text>
+<text x="24" y="138" fill="#f4f1f8" font-size="14">WO-104 Oven F3</text><rect x="24" y="146" width="520" height="14" rx="7" fill="#ffffff22"/><rect x="24" y="146" width="384.8" height="14" rx="7" fill="#c2334e"/><text x="556" y="158" fill="#e8a13a" font-size="14" font-weight="bold">74</text>
+<text x="24" y="190" fill="#f4f1f8" font-size="14">WO-102 Conveyor C1</text><rect x="24" y="198" width="520" height="14" rx="7" fill="#ffffff22"/><rect x="24" y="198" width="296.4" height="14" rx="7" fill="#c2334e"/><text x="556" y="210" fill="#e8a13a" font-size="14" font-weight="bold">57</text>
+<text x="24" y="242" fill="#f4f1f8" font-size="14">WO-103 Compressor A1</text><rect x="24" y="250" width="520" height="14" rx="7" fill="#ffffff22"/><rect x="24" y="250" width="280.8" height="14" rx="7" fill="#c2334e"/><text x="556" y="262" fill="#e8a13a" font-size="14" font-weight="bold">54</text>
+<text x="24" y="294" fill="#f4f1f8" font-size="14">WO-105 Packer K7</text><rect x="24" y="302" width="520" height="14" rx="7" fill="#ffffff22"/><rect x="24" y="302" width="148.2" height="14" rx="7" fill="#c2334e"/><text x="556" y="314" fill="#e8a13a" font-size="14" font-weight="bold">28.5</text>
+</svg>
